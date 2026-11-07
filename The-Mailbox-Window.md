@@ -26,7 +26,7 @@ The number on the right is how much more it's worth than selling to a vendor. **
 
 **Staying in your bags:** everything that stays, each with a reason in plain words, for example:
 - *sells better at a vendor*
-- *only 2s more than a vendor (needs 5s)*
+- *only 50c more than a vendor (needs 1s)*
 - *your First Aid needs it (until skill 150)*
 - *convert it: 4 make a Medium Leather (pays more)*
 - *locked (press to unlock)*

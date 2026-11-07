@@ -9,17 +9,17 @@ All the stacks of one item count together, so you never get "mail 20 Linen Cloth
 1. **Vendor value:** what a vendor would pay for the whole lot.
 2. **Auction value:** Auctionator's price, minus everything it costs to sell there:
    - the **AH cut** (5%),
-   - **half the deposit**, because the game gives the deposit back when the item sells and raw materials do sell (the deposit grows with the listing length you chose; 24h by default),
+   - **half the deposit**, because the game gives the deposit back when the item sells and raw materials do sell (the deposit grows with the listing length you chose, 24h by default, and is never under 1 silver per listing on Forever),
    - **postage**: 30 copper for each stack attached.
 3. **Disenchant value** (green, blue and purple gear, if you have a disenchant addon): what its enchanting materials sell for, minus postage.
 4. The best of auction and disenchant, minus the vendor value, is the **gain**.
-5. The item is mailed when the gain is at least the **minimum gain** you set: **5 silver and 25% more than the vendor price**, both, by default.
+5. The item is mailed when the gain is at least the **minimum gain** you set: **1 silver and 25% more than the vendor price**, both, by default.
 
-**Example:** 20 Linen Cloth, vendor 10c each, auction 40c each.
+**Example:** 20 Linen Cloth, vendor 10c each, auction 15c each.
 - Vendor: 2s.
-- Auction: 8s, minus the 5% cut, minus half of a 1s 20c deposit, minus 30c postage, leaves about 6s 70c.
-- Gain: 4s 70c. That's under 5s, so it **stays**.
-- At 60c each the gain is 8s 50c, and it's **mailed**.
+- Auction: 3s, minus the 5% cut, minus half of a 1s 20c deposit, minus 30c postage, leaves 1s 95c.
+- Gain: less than nothing, so it **stays** (sell it to a vendor).
+- At 40c each the auction leaves 6s 70c: a gain of 4s 70c, over 1s and over 25% of 2s, so it's **mailed**.
 
 ## Prices you can trust
 

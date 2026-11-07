@@ -10,7 +10,7 @@ Open with **Settings** in the mailbox window, `/mw`, or the minimap button.
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Gain at least** | 5s | An item has to make at least this much more than vendoring to be mailed |
+| **Gain at least** | 1s | An item has to make at least this much more than vendoring to be mailed |
 | **and at least N% over the vendor price** | 25% | ...and at least this much more, proportionally (so a 1g vendor item needs 25s more) |
 | **Auction listing** 2h / 8h / 24h | 24h | The listing length you use; it sets the deposit counted |
 | **Include disenchant value** | on with a disenchant addon | Compare disenchanting for green, blue and purple gear |
