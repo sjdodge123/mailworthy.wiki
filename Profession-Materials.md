@@ -11,7 +11,7 @@ Each crafting profession keeps its own kind of material:
 | Profession | Keeps |
 |---|---|
 | Tailoring | cloth (and bolts, spider silks) |
-| First Aid | cloth, plus the herbs, venom sacs and leather Forever's First Aid uses (it makes the healing potions on Forever, plus Anti-Venoms and Tourniquets) |
+| First Aid | cloth, plus the herbs, venom sacs, leather and poultice reagents Forever's First Aid uses (it makes the healing potions on Forever, plus Anti-Venoms, Tourniquets and Poultices) |
 | Leatherworking | leather, hides and scales |
 | Blacksmithing | metal and stone (ore, bars, stones) |
 | Engineering | metal and stone, plus parts, explosives and devices |
