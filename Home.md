@@ -13,6 +13,7 @@ Mailworthy is an addon for **WoW Forever**. It's for anyone who levels with full
 | Press **Send** | Sends it all in one press: 12 stacks per mail, no gold ever attached |
 | Log in on your bank alt | Tags each item: list it on the AH, bank it for later, disenchant it, or vendor it |
 | Bind a profession to a friend | Sends them your cloth, dust or herbs every time, as long as they still need them |
+| Turn on your guild's template | Sends each profession's materials to the guildmate your guild master picked; one press turns it off |
 
 ## Pages
 
@@ -22,6 +23,7 @@ Mailworthy is an addon for **WoW Forever**. It's for anyone who levels with full
 - [[What Stays in Your Bags]]: everything Mailworthy never mails
 - [[Profession Materials]]: why your tailor keeps cloth, and when they stop keeping it
 - [[Friends and Bindings]]: send a profession's materials to a guildmate
+- [[Guild Template]]: your guild master decides who gets what, for the whole guild
 - [[Mailworthy Talks to Mailworthy]]: what two players running it share (and what they don't)
 - [[Your Bank Alt]]: the tags and summary on the character that sells
 - [[Item Locks]]: keep anything, forever, with one click

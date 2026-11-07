@@ -6,7 +6,7 @@
 |---|---|
 | `/mw` | Settings |
 | `/mw scan` | What Mailworthy would mail and why, **with all the numbers** (sends nothing) |
-| `/mw friends` | Your bindings |
+| `/mw friends` | Your bindings and your guild's template |
 | `/mw summary` | On your bank alt: what to list, disenchant or vendor |
 | `/mw locks` | This character's locked items |
 | `/mw report` | A copyable report for bug reports |
@@ -33,6 +33,7 @@ Run `/mw scan`. Every item gets a line with its verdict and the math behind it: 
 | `comms` | Messages between Mailworthys |
 | `staleNudge` | The old-prices reminder |
 | `tiers` | Levelling past materials (every material is kept at any skill) |
+| `guildTemplate` | The guild template: nothing heard, sent or applied |
 
 ## Common questions
 
@@ -41,5 +42,7 @@ Run `/mw scan`. Every item gets a line with its verdict and the math behind it: 
 **The Send button is missing.** You're on the Inbox tab. Mail only goes out from Send Mail; open that tab.
 
 **My tailor's cloth is being mailed.** Your Tailoring is past it (every recipe using it is grey for you): see [[Profession Materials]]. Lock it to keep it anyway, or `/mw feature tiers off`.
+
+**My guild's template isn't showing.** It comes from any guildmate running Mailworthy who has it, when you log in; if nobody with a copy was online, open Friends later to ask again. `/mw report` has a "guild template" line, and one line for each rule left out for you and why.
 
 **My friend isn't getting anything.** Check the window's bindings: maybe it's skipped this visit, at the price cap, or your friend is past those materials. `/mw report` lists each binding with the friend's known skill.

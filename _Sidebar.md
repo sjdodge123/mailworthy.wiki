@@ -9,6 +9,7 @@
 - [[What Stays in Your Bags]]
 - [[Profession Materials]]
 - [[Friends and Bindings]]
+- [[Guild Template]]
 - [[Mailworthy Talks to Mailworthy]]
 - [[Your Bank Alt]]
 - [[Item Locks]]

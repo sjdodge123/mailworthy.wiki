@@ -37,6 +37,10 @@ In the mailbox window each binding has **Skip once** (not this visit; it comes b
 
 If your friend runs Mailworthy, their addon tells yours which of **their** characters has which profession. So a binding to "Bob" for Enchanting reaches **Bob's enchanter**: Bob if they enchant, otherwise their alt that does. It never goes to their bank alt. The window always shows exactly who will get the mail ("Bob Alt — Enchanting materials (their crafter)").
 
+## Your guild's template
+
+Your guild master (or an officer) can hand out bindings for the whole guild: see [[Guild Template]]. Your own bindings always come first.
+
 ## Several people in one go
 
 With bindings, one press of Send can mail several people. The top of the window lists every recipient with what they get and how many mails. The **Mailing** list is grouped by recipient, and the Send button names them ("Send to Roknua, Bob").
