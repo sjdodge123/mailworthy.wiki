@@ -63,8 +63,14 @@ Every one of Forever's recipes (over 2,000 across the eight crafting professions
 
 The whole table is in the addon (`TierData.lua`). If you find a number that's wrong for you in game, please report it on CurseForge or GitHub.
 
+### Checked against your own profession window
+
+Live numbers can move, so Mailworthy also checks the table against your game. When you open one of your crafting professions, it reads the colour of every recipe you know. If a recipe that isn't grey yet still uses a material the table says you're done with, that material stays until the recipe turns grey, and the window says why: *your Tailoring needs it (Soft-soled Linen Boots still yellow)*. It only reads the window, it never clicks anything. `/mw report` lists what it found; `/mw feature tierCheck off` turns the check off.
+
 ## Friends' skills count too
 
 If you send a profession's materials to a friend (see [[Friends and Bindings]]), Mailworthy applies the same rule to **their** skill. Once your friend's tailoring is past Linen Cloth, your linen goes to your bank alt instead.
+
+A binding only sends a profession's **primary** materials (cloth to a tailor or a first-aider, herbs to an alchemist, and so on). The extras a profession levels with, like an engineer's cloth, a blacksmith's gems or a first-aider's herbs, stay on the normal rules.
 
 To turn the tiers off and keep every material at any skill: `/mw feature tiers off`.
