@@ -23,7 +23,7 @@ Open the Mailworthy window and hover the item in your bags: the tooltip says whe
 
 ## Something looks wrong
 
-1. Run `/mw report`, copy the text and attach it to your bug report on CurseForge or GitHub. It has your settings, your bindings, the guild template, the Mailworthys you've heard from, the bag addons Mailworthy found, recent errors, and which game functions were available. For a pricing question, add the text from `/mw scan` (the item-by-item numbers).
+1. Run `/mw report`, copy the text and attach it to your bug report on CurseForge or GitHub. It has your settings, your bindings, the guild template, the Mailworthys you've heard from, your Mailworthy version and the newest one heard, the bag addons Mailworthy found, recent errors, and which game functions were available. For a pricing question, add the text from `/mw scan` (the item-by-item numbers).
 2. If a piece of Mailworthy misbehaves (especially with a controller), turn just that piece off and `/reload`:
 
 | Switch | Turns off |
@@ -42,6 +42,7 @@ Open the Mailworthy window and hover the item in your bags: the tooltip says whe
 | `questNeeds` | Keeping items an active quest asks for (quest items themselves still stay) |
 | `comms` | Messages between Mailworthys |
 | `peerMark` | The Mailworthy icon after the names of players who run it |
+| `versionNotice` | The "a newer Mailworthy is out" chat line and window line |
 | `staleNudge` | The old-prices reminder |
 | `tiers` | Levelling past materials (every material is kept at any skill) |
 | `tierCheck` | Reading your profession window to check the material tiers |

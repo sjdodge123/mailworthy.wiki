@@ -9,6 +9,7 @@ When you and your guildmates (or party) all run Mailworthy, the addons quietly s
 | Which of your characters on this realm and faction have which **crafting professions** | guild, party or raid | A binding reaches the friend's character that actually has the profession |
 | Your **skill levels** in those professions | guild, party or raid | A binding stops sending materials the friend has levelled past |
 | The **day** of your last Auctionator scan | guild, party or raid | Telling a guildmate their prices are old when yours are fresh |
+| Your **Mailworthy version** (releases after v0.30.0) | guild, party or raid | Telling a guildmate a newer Mailworthy is out |
 | Your guild's **template** (written by the guild master or officers, passed on by anyone) | guild | Who gets each profession's materials, for guildmates who turned it on: see [[Guild Template]] |
 | What **the items you mailed someone were worth** when you sent them, and how old your scan was (and, when the receiver's Mailworthy settles on another value, that value back to you) | only the two players of that mail, in a whisper | Both [[Mail Ledger]]s value the mail the same way |
 
@@ -22,6 +23,15 @@ Everything received is checked and treated as information only. It can only chan
 ## Who runs Mailworthy
 
 Wherever Mailworthy's windows name a player (Friends, the Guild window, the "To:" lines at the mailbox, the Mail ledger, the bank alt picker), a small **Mailworthy icon** follows the name when that player runs Mailworthy too: their Mailworthy said hello, or it's a character their hello listed, or it's one of your own characters. The bottom of the window says "(icon) runs Mailworthy" whenever one shows, so you never need to hover. `/mw feature peerMark off` hides the icons.
+
+## "A newer Mailworthy is out"
+
+Each Mailworthy says which version it is right after its hello. When a guildmate or party member runs a **newer** one than you:
+
+- one chat line tells you, once a session: "Mailworthy v0.31.0 is out (Bob has it); you have v0.30.0. Update from CurseForge.",
+- the bottom of the Mailworthy window and of the settings window say the same until you update.
+
+Only versions you hear straight from a player count: nothing is passed on from one Mailworthy to the next, so one player can't spread a version that doesn't exist. v0.30.0 and older don't say theirs (they keep working with yours), and a copy of Mailworthy that isn't a CurseForge release never says it and is never told. `/mw report` has a "version" line with the newest version heard and from whom.
 
 ## When it talks
 
@@ -55,3 +65,4 @@ This needs Auctionator: TradeSkillMaster doesn't say how old its prices are.
 - `/mw feature comms off`: no messages at all, sent or received (whispers included).
 - `/mw feature staleNudge off`: no price-age reminders.
 - `/mw feature peerMark off`: no Mailworthy icons after names.
+- `/mw feature versionNotice off`: no "a newer Mailworthy is out" lines (your version is still sent).
