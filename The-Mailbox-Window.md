@@ -22,13 +22,17 @@ Closed it on the Send Mail tab? It stays closed until you come back to that tab.
 
 | Chip | Means |
 |---|---|
-| **Auction** | It sells for more on the AH (after fees) than at a vendor |
-| **Disenchant** | Its enchanting materials are worth more than the item |
-| **Bank** | Worth holding on the alt for a later phase of the realm (see [[How Mailworthy Decides]]) |
+| **AH auction** | It sells for more on the AH (after fees) than at a vendor |
+| **DE disenchant** | Its enchanting materials are worth more than the item |
+| **BA bank** | Worth holding on the alt for a later phase of the realm (see [[How Mailworthy Decides]]), or your profession's materials with "on my bank alt" |
+| **BA pinned** | You pinned it to your bank alt (see [[Pins]]) |
+| **V vendor** | A vendor beats the auction house, and Send by tag's **V** is on: the bank alt sells it |
 | **No price** | No auction price yet: your bank alt holds it until there is one |
 | **Common** | Sent without a price: a white item with no price addon, or a staple trade good (see [[Price Sources]]) |
-| **to Bob** | Goes to a friend through a binding or a guild rule |
-| **back to Bob** | Goes back to the person who mailed it to you ([[Return to Sender]]) |
+| **to Bob** | Goes to a friend through a binding or a guild rule (the **F** tag's orange) |
+| **back to Bob** | Goes back to the person who mailed it to you ([[Return to Sender]]; the **R** tag's rose) |
+
+Each chip has the colour of the item's bag tag (see [[Your Bank Alt]]). Under Staying, what stays to bank here reads in **BH** teal, and vendor pins in **V** brown.
 
 The number on the right is how much more it's worth than selling to a vendor. **Press a row to keep that item** (it gets locked and moves to Staying).
 

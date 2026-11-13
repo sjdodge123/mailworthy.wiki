@@ -2,7 +2,9 @@
 
 Your crafters need their materials. Mailworthy keeps them in your bags instead of mailing them to the auction house, **until you've levelled past them**. Then they're sold like anything else, or sent to a friend who still needs them.
 
-Don't want any of this? Settings → **Keep my professions' materials: off**. Then every material is judged on price like any other item and goes to your bank alt.
+Don't want any of this? Settings → **This character keeps its profession materials: off**. Then every material is judged on price like any other item and goes to your bank alt. It's **per character**: an enchanter bank alt can turn it off and sell (AH) the dust from what it disenchants, while your mains keep their materials. What a character keeps shows the **BH** tag (bank it here) where tags show.
+
+Want your crafting materials to wait on your bank alt instead? Press the button again for **on my bank alt (BA)**: they're still kept for your crafting, but Send mails them to the bank alt (tag **BA**, chip **BA bank**, "bank: your Tailoring needs it"); mail them back when you craft. Materials worth converting now (leather to the next tier) stay here, and so does everything in [[What Stays in Your Bags]]. Without a price addon only white items and staples go, as always. Send by tag's **BA** switch holds them back too.
 
 ## What each profession keeps
 

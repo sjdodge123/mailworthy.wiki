@@ -1,6 +1,6 @@
 # Bag Addons
 
-Mailworthy draws two things on your bag icons: the **AH / B / DE / V** tags (see [[Your Bank Alt]]) and the **blue lock glow** (see [[Item Locks]]). Both work in the game's own bags and in the most popular bag addons with a Forever build, and the tags also show at the auction house in Auctionator.
+Mailworthy draws two things on your bag icons: the **AH / BA / BH / DE / V / F / R** tags (see [[Your Bank Alt]]) and the glow on locked (blue) and pinned items (in their tag's colour; see [[Item Locks]] and [[Pins]]). Both work in the game's own bags and in the most popular bag addons with a Forever build, and the tags also show at the auction house in Auctionator.
 
 | Where | Tags | Lock glow | Legend | Switch |
 |---|---|---|---|---|

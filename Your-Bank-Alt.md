@@ -16,16 +16,21 @@ The bank alt is saved per realm and faction, so all your characters there send t
 
 Each item in the bank alt's bags gets a small corner tag, worked out again with **the bank alt's own, fresh prices** (the market may have moved since you mailed it):
 
-| Tag | Do this |
-|---|---|
-| **AH** (blue) | List it on the auction house |
-| **B** | Bank it: it should sell for more in a later phase of the realm (see [[How Mailworthy Decides]]). You can still list it any time; tags are advice. |
-| **DE** (purple) | Disenchant it: the materials are worth more |
-| **V** | Vendor it: today a vendor pays more |
+| Tag | Colour | Means |
+|---|---|---|
+| **AH** | blue | List it on the auction house |
+| **BA** | green | Bank it **on your bank alt**: Send mails it there. A pinned item, or one that should sell for more in a later phase of the realm (see [[How Mailworthy Decides]]) |
+| **BH** | teal | Bank it **here**, on this character: your own profession needs it, it's pinned to bank here, or this is the bank alt |
+| **DE** | purple | Disenchant it: the materials are worth more |
+| **V** | brown | Vendor it: today a vendor pays more |
+| **F** | orange | A friend's binding takes it at the mailbox (see [[Friends and Bindings]]) |
+| **R** | rose | Return to sender is on and it goes back to whoever mailed it (see [[Return to Sender]]) |
 
-A legend under your bags says what each tag means. The tags also show in Baganator, Bagnon, ArkInventory and BetterBags, and on Auctionator's Selling tab: see [[Bag Addons]].
+Each colour is the same everywhere Mailworthy marks an item: the bag tag, a pin's glow, the chip on its row in the Mailworthy window, the bank alt summary, the tooltip line and the legend. Tags are advice: you can still list anything any time.
 
-Want the tags on all your characters, not just the bank alt? Settings → **Bag tags: every character**.
+The tags say what the mailbox does: an item a friend's binding takes is **F**, not AH, and while Return to sender is on what goes back is **R**. A legend under your bags lists the tags your bags show right now. The tags also show in Baganator, Bagnon, ArkInventory and BetterBags, and on Auctionator's Selling tab: see [[Bag Addons]].
+
+Want the tags on all your characters, not just the bank alt? Settings → **Bag tags: every character**. Pinned items always show their tag, on every character (see [[Pins]]).
 
 ## Tooltips
 
@@ -49,7 +54,7 @@ Prefer the old way, where the button opened only the summary? `/mw feature bankA
 
 ## The summary
 
-**Mailworthy: what to sell** sums up what to list and the expected gain, what to bank for later, what to disenchant, and what's now better at a vendor. Open it with **Summary...** in the bank alt's Mailworthy window, Settings → **Bank alt summary...**, or `/mw summary`. **Scan details** shows every item with the numbers.
+**Mailworthy: what to sell** sums up what to list and the expected gain, what to bank for later, your pinned items, what to disenchant, and what's now better at a vendor, each with its tag's colour. Open it with **Summary...** in the bank alt's Mailworthy window, Settings → **Bank alt summary...**, or `/mw summary`. **Scan details** shows every item with the numbers.
 
 ## Skip once
 
@@ -62,8 +67,9 @@ That's fine. The Mailworthy window still opens, and:
 - the top line says **No bank alt: what's worth selling stays**;
 - what would go to a bank alt is listed under Staying (*Auction +5s: no bank alt*);
 - your bindings and Return to sender still mail;
-- your own bags get the **AH / B / DE / V** tags, so you can sell it all yourself.
+- your own bags get the tags (what would go to a bank alt to bank is **BH** here), so you can sell it all yourself;
+- your pinned items stay, to bank here (**BH**).
 
 ## On your main, after sending
 
-After you press Send, the items left in your main's bags that sell better at a vendor get a **V** tag (grey junk too) for the rest of the session. Next time you pass a vendor, sell the V's. Locking an item removes its V.
+From your first Send on, a main shows **every tag** on what's left in its bags (V on what sells better at a vendor, grey junk too), worked out with the Mailworthy window's own settings. It's saved for that character, so a /reload or a relog keeps them. Next time you pass a vendor, sell the V's. Locking an item removes its tag.

@@ -16,6 +16,8 @@
 - [[Mailworthy Talks to Mailworthy]]
 - [[Your Bank Alt]]
 - [[Item Locks]]
+- [[Pins]]
+- [[Selling at a Vendor]]
 
 **Reference**
 - [[Bag Addons]]

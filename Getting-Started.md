@@ -27,7 +27,7 @@ Mail only goes out from the **Send Mail** tab. Opened on the Inbox, Send is grey
 
 ## 4. On your bank alt
 
-Log in on the bank alt and collect the mail. Each item in your bags gets a small tag that says what to do with it: **AH** (list it), **B** (bank it for later), **DE** (disenchant it) or **V** (vendor it). See [[Your Bank Alt]]. Using Baganator, Bagnon, ArkInventory or BetterBags? The tags show there too: see [[Bag Addons]].
+Log in on the bank alt and collect the mail. Each item in your bags gets a small tag that says what to do with it: **AH** (list it), **BH** (bank it here), **DE** (disenchant it) or **V** (vendor it). See [[Your Bank Alt]]. Using Baganator, Bagnon, ArkInventory or BetterBags? The tags show there too: see [[Bag Addons]].
 
 Want something back on a main? Press **Return to sender** in the bank alt's Mailworthy window: see [[Return to Sender]].
 

@@ -13,6 +13,9 @@
 | `/mw ledger` | The mail ledger: what you owe, and **Export log...** |
 | `/mw summary` | On your bank alt (or without one): what to list, disenchant or vendor |
 | `/mw locks` | This character's locked items |
+| `/mw pins` | Your pinned items (bank pins, and where this character banks them; vendor pins) |
+| `/mw vendor` | At a merchant: the list of V items to sell (see [[Selling at a Vendor]]) |
+| `/mw pinwarning on` / `off` | The warning when a pin to the bank alt takes what your profession uses |
 | `/mw report` | A copyable report for bug reports |
 | `/mw feature <name> on/off` | Turn one part of Mailworthy off (then `/reload`); `/mw feature` alone lists them all with their state |
 | `/mw help` | All commands |
@@ -30,11 +33,13 @@ Open the Mailworthy window and hover the item in your bags: the tooltip says whe
 |---|---|
 | `mailButton` | The Mailworthy button under the mail window |
 | `autoOpen` | The window opening by itself on the Send Mail tab |
-| `padTriangle` / `padNav` / `padLock` | Triangle to open, D-pad navigation, L3 lock |
+| `padTriangle` / `padNav` / `padLock` / `padPin` | Triangle to open, D-pad navigation, L3 lock, R3 pin |
 | `altClickLock` | Alt+click lock |
-| `slotBorder` | The blue lock glow |
+| `pinClick` | Ctrl+Alt+click pin |
+| `vendorButton` / `padVendor` | The sell V button and window at a merchant; Triangle there |
+| `slotBorder` | The lock and pin glow |
 | `minimapButton` | The minimap button |
-| `bankAltTags` | The AH / B / DE / V bag tags, everywhere they show |
+| `bankAltTags` | The bag tags (AH, BA, BH, DE, V, F, R), everywhere they show |
 | `tooltipLines` | Mailworthy's lines in item tooltips |
 | `bankAltMail` | On the bank alt, the Mailworthy button opens only the summary instead of the window |
 | `returnToSender` | The Return to sender button |
