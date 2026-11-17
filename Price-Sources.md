@@ -6,7 +6,7 @@ Mailworthy never scans the auction house itself. It reads the prices another add
 |---|---|---|
 | **Auctionator** | Prices: Auctionator | Auctionator's scans (recommended) |
 | **TradeSkillMaster** only | Prices: TradeSkillMaster | TSM's prices for your realm |
-| Both | Prices: Auctionator (TSM installed, not used) | Auctionator |
+| Both | Prices: Auctionator + TSM (whichever is fresher per item) | For each item, whichever has the more recent price |
 | Neither | Prices: none (install Auctionator or TSM; white items and staple trade goods only) | No prices: the simple rule below |
 
 ## Auctionator
@@ -18,13 +18,19 @@ Run an Auctionator scan at the auction house now and then. Mailworthy uses its l
 
 ## TradeSkillMaster
 
-Without Auctionator, Mailworthy takes TSM's prices for **your realm**: its lowest buyout, or its market value when that is lower. Never region prices: the item sells on your realm's auction house.
+Mailworthy takes TSM's prices for **your realm**: its lowest buyout, or its market value when that is lower. Never region prices: the item sells on your realm's auction house.
 
-TSM doesn't tell other addons how old a price is or how it moved, so with TSM alone:
-- there's no "price too old" rule and no reminder to rescan,
-- there's no three-day median and no flood check.
+TSM doesn't tell other addons how a price moved, so with TSM alone there's no three-day median, no flood check and no reminder to rescan. Mailworthy reads how old TSM's realm data is from what TSM's desktop app last downloaded (`/mw report` shows "TSM realm data N days old"); data **over 7 days old** stops counting, like Auctionator's.
 
-If both addons are installed, Auctionator wins, for exactly those reasons.
+## Both
+
+With both installed, Mailworthy prices each item from whichever addon has the **more recent** price for it:
+
+- Auctionator scanned it more recently than TSM's data (or on the same day): Auctionator's price.
+- Auctionator has no price for it, or an older one than TSM's data: TSM's price. The window's workings say so: "AH 9s each (TSM; Auctionator: no price)".
+- Neither has a current price: it goes to your bank alt like any item without a price.
+
+So Auctionator can stay installed just for its Selling tab: what you never scanned with it is priced by TSM. If Mailworthy can't tell how old TSM's data is (`/mw report` says why), TSM only fills in where Auctionator has no current price.
 
 ## Neither
 
